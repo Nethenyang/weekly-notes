@@ -1,0 +1,38 @@
+# --- 1. 排除两个项目中的数据集 (最占空间) ---
+ultralytics-8.3.163/datasets/
+手写数字识别/dataset/
+手写数字识别/data/
+
+# --- 2. 排除训练出的权重文件 (GitHub 传不动) ---
+*.pt
+*.pth
+*.onnx
+runs/
+
+# --- 3. 排除 IDE 和系统缓存 ---
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+
+
+# 训练过程产生的大文件
+*.pt
+*.pth
+runs/
+*.log
+__pycache__/
+
+# 数据集文件夹（不要传）
+ultralytics-8.3.163/datasets/
+手写数字识别/dataset/
+
+# 隐藏配置
+.idea/
+.ipynb_checkpoints/
+# 针对 ultralytics 文件夹的暴力拦截
+ultralytics-8.3.163/runs/
+ultralytics-8.3.163/datasets/
+ultralytics-8.3.163/**/*.pt
+ultralytics-8.3.163/**/*.pth
+ultralytics-8.3.163/docs/
